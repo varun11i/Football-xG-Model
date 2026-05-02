@@ -271,29 +271,29 @@ Expected-Goals-main/plots/
 
 ### Plot Gallery
 
-![Output 1](Expected-Goals-main/plots/output-1.png)
+![Output 1](plots/output-1.png)
 
-![Output 2](Expected-Goals-main/plots/output-2.png)
+![Output 2](plots/output-2.png)
 
-![Output 3](Expected-Goals-main/plots/output-3.png)
+![Output 3](plots/output-3.png)
 
-![Output 4](Expected-Goals-main/plots/output-4.png)
+![Output 4](plots/output-4.png)
 
-![Output 5](Expected-Goals-main/plots/output-5.png)
+![Output 5](plots/output-5.png)
 
-![Output 6](Expected-Goals-main/plots/output-6.png)
+![Output 6](plots/output-6.png)
 
-![Output 7](Expected-Goals-main/plots/output-7.png)
+![Output 7](plots/output-7.png)
 
-![Output 8](Expected-Goals-main/plots/output-8.png)
+![Output 8](plots/output-8.png)
 
-![Output 9](Expected-Goals-main/plots/output-9.png)
+![Output 9](plots/output-9.png)
 
-![Output 10](Expected-Goals-main/plots/output-10.png)
+![Output 10](plots/output-10.png)
 
-![Output 11](Expected-Goals-main/plots/output-11.png)
+![Output 11](plots/output-11.png)
 
-![Output 12](Expected-Goals-main/plots/output-12.png)
+![Output 12](plots/output-12.png)
 
 ---
 
