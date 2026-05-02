@@ -422,24 +422,6 @@ For full reproducibility, users may need to update notebook file paths or provid
 
 The project still includes the processed shot dataset and generated outputs needed to understand the main xG analysis.
 
----
-
-## Report
-
-The project PDF is included as:
-
-```text
-B106_Varun Mehrotra_AI-Project.pdf
-```
-
-It provides a presentation-style summary of:
-
-- What Expected Goals means
-- Why shots are the foundation of xG modeling
-- Data flow diagrams
-- Model outputs
-- Player comparison
-- Final conclusions
 
 ---
 
