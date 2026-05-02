@@ -3,7 +3,6 @@
 **Varun Mehrotra**
 
 ---
-
 # Football xG Model
 
 This project builds and analyzes an Expected Goals (xG) model for football shot data. Expected Goals is a football analytics metric that estimates the probability that a given shot will result in a goal based on shot characteristics such as location, angle, distance, body part, and match context.
@@ -49,7 +48,7 @@ The model does not directly account for player skill. Instead, it estimates the 
 The main dataset included in this repository is:
 
 ```text
-allShots.csv
+Expected-Goals-main/allShots.csv
 ```
 
 The dataset contains shot-level football data from multiple competitions.
@@ -177,8 +176,6 @@ The notebook separates:
 
 Shot maps help visualize where players are shooting from and how their shot locations differ.
 
-Examples include player-level shot maps for major footballers such as Lionel Messi.
-
 ---
 
 ### `goalscorers.ipynb`
@@ -266,24 +263,37 @@ General intuition:
 
 ## Visual Outputs
 
-The repository includes output images generated from the notebooks:
+The repository includes output images generated from the notebooks. These plots are stored in:
 
 ```text
-output-1.png
-output-2.png
-output-3.png
-output-4.png
-output-5.png
-output-6.png
-output-7.png
-output-8.png
-output-9.png
-output-10.png
-output-11.png
-output-12.png
+Expected-Goals-main/plots/
 ```
 
-These images include plots from the xG analysis, shot distributions, player comparisons, and model outputs.
+### Plot Gallery
+
+![Output 1](Expected-Goals-main/plots/output-1.png)
+
+![Output 2](Expected-Goals-main/plots/output-2.png)
+
+![Output 3](Expected-Goals-main/plots/output-3.png)
+
+![Output 4](Expected-Goals-main/plots/output-4.png)
+
+![Output 5](Expected-Goals-main/plots/output-5.png)
+
+![Output 6](Expected-Goals-main/plots/output-6.png)
+
+![Output 7](Expected-Goals-main/plots/output-7.png)
+
+![Output 8](Expected-Goals-main/plots/output-8.png)
+
+![Output 9](Expected-Goals-main/plots/output-9.png)
+
+![Output 10](Expected-Goals-main/plots/output-10.png)
+
+![Output 11](Expected-Goals-main/plots/output-11.png)
+
+![Output 12](Expected-Goals-main/plots/output-12.png)
 
 ---
 
@@ -305,18 +315,20 @@ Football-xG-Model/
     ├── Expected Goals.html
     ├── Preprocess.ipynb
     ├── allShots.csv
-    ├── output-1.png
-    ├── output-2.png
-    ├── output-3.png
-    ├── output-4.png
-    ├── output-5.png
-    ├── output-6.png
-    ├── output-7.png
-    ├── output-8.png
-    ├── output-9.png
-    ├── output-10.png
-    ├── output-11.png
-    └── output-12.png
+    │
+    └── plots/
+        ├── output-1.png
+        ├── output-2.png
+        ├── output-3.png
+        ├── output-4.png
+        ├── output-5.png
+        ├── output-6.png
+        ├── output-7.png
+        ├── output-8.png
+        ├── output-9.png
+        ├── output-10.png
+        ├── output-11.png
+        └── output-12.png
 ```
 
 ---
